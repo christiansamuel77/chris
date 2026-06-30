@@ -1,0 +1,6 @@
+{
+  "name": "YouTube",
+  "description": "A pixel-perfect replication of YouTube with search, home feed, vertical Shorts player, Watch page with interactive embeds, subscriptions, dynamic custom comments, history, and an AI Video Co-pilot powered by Gemini for instant summaries and chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
